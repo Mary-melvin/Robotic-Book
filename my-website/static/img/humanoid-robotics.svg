@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Humanoid Robotics Icon -->
+  <defs>
+    <linearGradient id="robotGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Robot body -->
+  <rect x="80" y="80" width="40" height="60" rx="20" fill="url(#robotGradient)" stroke="white" stroke-width="2"/>
+
+  <!-- Robot head -->
+  <circle cx="100" cy="60" r="20" fill="url(#robotGradient)" stroke="white" stroke-width="2"/>
+
+  <!-- Robot arms -->
+  <rect x="60" y="90" width="20" height="8" rx="4" fill="url(#robotGradient)" stroke="white" stroke-width="1"/>
+  <rect x="120" y="90" width="20" height="8" rx="4" fill="url(#robotGradient)" stroke="white" stroke-width="1"/>
+
+  <!-- Robot legs -->
+  <rect x="85" y="140" width="8" height="20" rx="4" fill="url(#robotGradient)" stroke="white" stroke-width="1"/>
+  <rect x="107" y="140" width="8" height="20" rx="4" fill="url(#robotGradient)" stroke="white" stroke-width="1"/>
+
+  <!-- Robot face -->
+  <circle cx="95" cy="58" r="2" fill="white"/>
+  <circle cx="105" cy="58" r="2" fill="white"/>
+  <path d="M95,63 Q100,65 105,63" stroke="white" stroke-width="1.5" fill="none"/>
+
+  <!-- Circuit patterns -->
+  <path d="M90,70 Q95,68 100,70 Q105,68 110,70" stroke="white" stroke-width="1" opacity="0.6"/>
+  <path d="M90,75 Q95,73 100,75 Q105,73 110,75" stroke="white" stroke-width="1" opacity="0.6"/>
+
+  <!-- Humanoid elements -->
+  <path d="M90,85 L95,83 M105,83 L110,85" stroke="white" stroke-width="1.5" opacity="0.7"/>
+  <path d="M85,100 L88,98 M112,98 L115,100" stroke="white" stroke-width="1.5" opacity="0.7"/>
+</svg>

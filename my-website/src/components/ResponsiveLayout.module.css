@@ -1,0 +1,27 @@
+.responsiveLayout {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Tablet styles */
+@media (max-width: 996px) {
+  .responsiveLayout {
+    padding: 0 15px;
+  }
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .responsiveLayout {
+    padding: 0 10px;
+  }
+}
+
+/* Small mobile styles */
+@media (max-width: 480px) {
+  .responsiveLayout {
+    padding: 0 8px;
+  }
+}

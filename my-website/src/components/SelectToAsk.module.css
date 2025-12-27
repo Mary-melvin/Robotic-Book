@@ -1,0 +1,28 @@
+.selectToAskPopup {
+  position: fixed;
+  z-index: 10000;
+  background-color: var(--ifm-color-primary);
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  padding: 4px;
+}
+
+.askButton {
+  background-color: white;
+  color: var(--ifm-color-primary);
+  border: 1px solid var(--ifm-color-primary);
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.askButton:hover {
+  background-color: #f0f0f0;
+}
+
+.askButton:active {
+  background-color: #e0e0e0;
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Human-Robot Collaboration -->
+  <defs>
+    <linearGradient id="collabGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Human figure -->
+  <circle cx="60" cy="60" r="15" fill="#fbbf24"/>
+  <line x1="60" y1="75" x2="60" y2="110" stroke="#fbbf24" stroke-width="8"/>
+  <line x1="50" y1="85" x2="70" y2="85" stroke="#fbbf24" stroke-width="8"/>
+  <line x1="60" y1="110" x2="50" y2="130" stroke="#fbbf24" stroke-width="6"/>
+  <line x1="60" y1="110" x2="70" y2="130" stroke="#fbbf24" stroke-width="6"/>
+
+  <!-- Robot figure -->
+  <rect x="120" y="55" width="20" height="20" rx="10" fill="url(#collabGradient)" stroke="white" stroke-width="2"/>
+  <rect x="120" y="75" width="20" height="40" rx="10" fill="url(#collabGradient)" stroke="white" stroke-width="2"/>
+  <line x1="110" y1="85" x2="120" y2="85" stroke="url(#collabGradient)" stroke-width="6"/>
+  <line x1="140" y1="85" x2="150" y2="85" stroke="url(#collabGradient)" stroke-width="6"/>
+  <line x1="125" y1="115" x2="115" y2="135" stroke="url(#collabGradient)" stroke-width="6"/>
+  <line x1="135" y1="115" x2="145" y2="135" stroke="url(#collabGradient)" stroke-width="6"/>
+
+  <!-- Collaboration elements -->
+  <path d="M80,90 Q100,85 120,90" fill="none" stroke="white" stroke-width="2" stroke-dasharray="3,3" opacity="0.7"/>
+  <circle cx="100" cy="85" r="3" fill="white"/>
+
+  <!-- Handshake/gesture -->
+  <path d="M75,100 Q90,95 105,100" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+  <path d="M95,100 Q100,95 105,100" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+</svg>

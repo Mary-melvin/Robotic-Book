@@ -1,0 +1,291 @@
+/**
+ * Custom CSS for radiant navy blue theme with white text
+ * Apply this theme to the Physical AI & Humanoid Robotics book
+ */
+
+/* Define navy blue color variables */
+:root {
+  --navy-primary: #0a1a3f;      /* Deep navy blue */
+  --navy-secondary: #1e3a8a;    /* Rich navy blue */
+  --navy-accent: #3b82f6;       /* Bright blue accent */
+  --navy-light: #1e40af;        /* Lighter navy */
+  --navy-dark: #0f172a;         /* Very dark navy */
+}
+
+/* Apply navy blue theme to body */
+body {
+  background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-secondary) 100%) !important;
+  color: white !important;
+}
+
+/* Header and navigation */
+.navbar {
+  background: rgba(15, 23, 42, 0.95) !important;
+  backdrop-filter: blur(10px) !important;
+  color: white !important;
+}
+
+.navbar__title,
+.navbar__link {
+  color: white !important;
+}
+
+/* Hero section with radiant navy blue */
+.hero--primary {
+  background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-secondary) 50%, var(--navy-light) 100%) !important;
+  color: white !important;
+}
+
+.hero__title,
+.hero__subtitle {
+  color: white !important;
+}
+
+/* Main content area */
+.main-wrapper {
+  background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-secondary) 100%) !important;
+  color: white !important;
+}
+
+/* Article and markdown content */
+article,
+.markdown {
+  background: rgba(15, 23, 42, 0.9) !important;
+  color: white !important;
+  border-radius: 12px !important;
+  padding: 2rem !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Headings */
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4,
+.markdown h5,
+.markdown h6 {
+  color: white !important;
+  border-bottom: 2px solid var(--navy-accent) !important;
+}
+
+/* Paragraphs and text */
+.markdown p,
+.markdown li,
+.markdown td {
+  color: white !important;
+}
+
+/* Links */
+.markdown a {
+  color: var(--navy-accent) !important;
+}
+
+.markdown a:hover {
+  color: #60a5fa !important;
+}
+
+/* Code blocks */
+.markdown code {
+  background: rgba(30, 58, 138, 0.3) !important;
+  color: white !important;
+  border: 1px solid var(--navy-accent) !important;
+}
+
+.markdown pre {
+  background: rgba(15, 23, 42, 0.8) !important;
+  border: 1px solid var(--navy-accent) !important;
+  color: white !important;
+}
+
+/* Tables */
+.markdown table {
+  background: rgba(30, 58, 138, 0.2) !important;
+  border: 1px solid var(--navy-accent) !important;
+}
+
+.markdown th {
+  background: linear-gradient(135deg, var(--navy-secondary) 0%, var(--navy-light) 100%) !important;
+  color: white !important;
+}
+
+.markdown td {
+  color: white !important;
+  border: 1px solid var(--navy-accent) !important;
+}
+
+/* Blockquotes */
+.markdown blockquote {
+  background: rgba(30, 58, 138, 0.3) !important;
+  border-left: 4px solid var(--navy-accent) !important;
+  color: white !important;
+}
+
+/* Cards and feature sections */
+.card {
+  background: rgba(15, 23, 42, 0.9) !important;
+  border: 1px solid var(--navy-accent) !important;
+  color: white !important;
+}
+
+.card__header {
+  background: linear-gradient(135deg, var(--navy-secondary) 0%, var(--navy-light) 100%) !important;
+  color: white !important;
+}
+
+.card__body {
+  color: white !important;
+}
+
+.card__footer {
+  background: rgba(30, 58, 138, 0.2) !important;
+  color: white !important;
+}
+
+/* Sidebar navigation */
+.sidebar {
+  background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-dark) 100%) !important;
+  color: white !important;
+}
+
+.menu__link,
+.menu__link--sublist,
+.menu__link--active {
+  color: white !important;
+}
+
+.menu__link:hover,
+.menu__link--active {
+  background: rgba(30, 58, 138, 0.3) !important;
+  color: white !important;
+}
+
+/* Buttons */
+.button {
+  background: var(--navy-secondary) !important;
+  color: white !important;
+  border: 1px solid var(--navy-accent) !important;
+}
+
+.button:hover {
+  background: var(--navy-light) !important;
+  color: white !important;
+}
+
+/* Strong text */
+.markdown strong {
+  color: var(--navy-accent) !important;
+}
+
+/* Emphasis */
+.markdown em {
+  color: #93c5fd !important;
+}
+
+/* Highlighted code lines */
+.docusaurus-highlight-code-line {
+  background-color: rgba(30, 58, 138, 0.5) !important;
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-primary) 100%) !important;
+  color: white !important;
+}
+
+/* Search bar */
+.search-bar {
+  background: rgba(15, 23, 42, 0.8) !important;
+  color: white !important;
+  border: 1px solid var(--navy-accent) !important;
+}
+
+/* Pagination */
+.pagination-nav {
+  background: rgba(15, 23, 42, 0.5) !important;
+  border: 1px solid var(--navy-accent) !important;
+  border-radius: 8px !important;
+}
+
+/* Custom styling for book-like appearance */
+.book-page {
+  background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-secondary) 100%) !important;
+  min-height: 100vh !important;
+  padding: 2rem !important;
+}
+
+.book-content {
+  background: rgba(15, 23, 42, 0.95) !important;
+  color: white !important;
+  border-radius: 16px !important;
+  padding: 3rem !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4) !important;
+  border: 2px solid var(--navy-accent) !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+
+/* Chapter titles */
+.chapter-title {
+  color: white !important;
+  text-align: center !important;
+  font-size: 2.5rem !important;
+  margin-bottom: 2rem !important;
+  text-shadow: 0 0 20px rgba(59, 130, 246, 0.5) !important;
+}
+
+/* Page numbers and navigation */
+.page-nav {
+  color: white !important;
+}
+
+/* Table of contents */
+.toc {
+  background: rgba(15, 23, 42, 0.8) !important;
+  border: 1px solid var(--navy-accent) !important;
+  color: white !important;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .book-content {
+    padding: 1.5rem !important;
+    margin: 1rem !important;
+  }
+
+  .chapter-title {
+    font-size: 2rem !important;
+  }
+}
+
+/* Add glowing effect to important elements */
+.glow {
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.7) !important;
+}
+
+/* Custom scrollbar for the theme */
+::-webkit-scrollbar {
+  width: 12px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--navy-primary) !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--navy-accent) !important;
+  border-radius: 6px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--navy-light) !important;
+}
+
+/* Special effects for interactive elements */
+.interactive-element {
+  transition: all 0.3s ease !important;
+}
+
+.interactive-element:hover {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.5) !important;
+  transform: translateY(-2px) !important;
+}

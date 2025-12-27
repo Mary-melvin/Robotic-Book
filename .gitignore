@@ -1,0 +1,93 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build outputs
+build/
+dist/
+*.egg
+*.egg-info/
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Docusaurus
+.docusaurus/
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.pytest_cache/
+.pyre/
+
+# Backend specific
+backend/__pycache__/
+backend/*.pyc
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/htmlcov/
+backend/.env
+backend/*.log
+
+# Backend virtual environment (if used)
+backend/venv/
+backend/env/
+backend/.venv/
+
+# Database
+*.db
+*.db-journal
+
+# Testing
+coverage/
+coverage.xml
+*.gcov
+*.lcov
+
+# CI/CD
+.semaphore/
+.github/
+.gitlab/
+
+# Sensitive files
+secrets/
+*.key
+*.pem
+*.crt
+*.cert
+config.json

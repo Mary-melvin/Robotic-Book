@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Physical AI Focus Icon -->
+  <defs>
+    <linearGradient id="aiGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Brain with physical elements -->
+  <circle cx="100" cy="100" r="70" fill="url(#aiGradient)" stroke="white" stroke-width="3"/>
+
+  <!-- Brain pattern -->
+  <path d="M70,80 Q80,70 90,80 Q100,70 110,80 Q120,70 130,80" fill="none" stroke="white" stroke-width="2" opacity="0.7"/>
+  <path d="M70,100 Q80,90 90,100 Q100,90 110,100 Q120,90 130,100" fill="none" stroke="white" stroke-width="2" opacity="0.7"/>
+  <path d="M70,120 Q80,110 90,120 Q100,110 110,120 Q120,110 130,120" fill="none" stroke="white" stroke-width="2" opacity="0.7"/>
+
+  <!-- Physical elements - gears -->
+  <circle cx="70" cy="70" r="12" fill="none" stroke="white" stroke-width="2"/>
+  <circle cx="130" cy="70" r="12" fill="none" stroke="white" stroke-width="2"/>
+  <circle cx="100" cy="130" r="12" fill="none" stroke="white" stroke-width="2"/>
+
+  <!-- Gear teeth -->
+  <path d="M70,58 L73,62 M73,58 L70,62 M82,58 L85,62 M85,58 L82,62" stroke="white" stroke-width="1.5"/>
+  <path d="M130,58 L133,62 M133,58 L130,62 M142,58 L145,62 M145,58 L142,62" stroke="white" stroke-width="1.5"/>
+  <path d="M88,130 L91,134 M91,130 L88,134 M102,130 L105,134 M105,130 L102,134" stroke="white" stroke-width="1.5"/>
+
+  <!-- Focus rays -->
+  <line x1="100" y1="30" x2="100" y2="170" stroke="white" stroke-width="1" stroke-dasharray="2,2" opacity="0.5"/>
+  <line x1="30" y1="100" x2="170" y2="100" stroke="white" stroke-width="1" stroke-dasharray="2,2" opacity="0.5"/>
+</svg>

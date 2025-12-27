@@ -1,0 +1,190 @@
+openapi: 3.0.0
+info:
+  title: RAG Chatbot API
+  description: API for the Retrieval-Augmented Generation chatbot that answers questions based on book content
+  version: 1.0.0
+servers:
+  - url: https://api.example.com/v1
+    description: Production server
+  - url: https://staging-api.example.com/v1
+    description: Staging server
+
+paths:
+  /chat/query:
+    post:
+      summary: Submit a query to the RAG chatbot
+      description: Submit a question to the RAG chatbot and receive an answer based on book content with source citations
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ChatQueryRequest'
+      responses:
+        '200':
+          description: Successful response with answer and citations
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ChatQueryResponse'
+        '400':
+          description: Invalid request
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /translate:
+    post:
+      summary: Translate content to Urdu
+      description: Translate book content to Urdu
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TranslateRequest'
+      responses:
+        '200':
+          description: Successfully translated content
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TranslateResponse'
+        '400':
+          description: Invalid request
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+components:
+  schemas:
+    ChatQueryRequest:
+      type: object
+      required:
+        - query
+      properties:
+        query:
+          type: string
+          description: The question to ask the chatbot
+          example: "What are the key components of a humanoid robot?"
+        userId:
+          type: string
+          description: Optional user identifier for tracking
+          example: "user-12345"
+        chapterId:
+          type: string
+          description: Optional chapter context for the query
+          example: "chapter-ros2-fundamentals"
+
+    ChatQueryResponse:
+      type: object
+      required:
+        - answer
+        - citations
+        - queryId
+      properties:
+        answer:
+          type: string
+          description: The chatbot's answer to the query
+          example: "The key components of a humanoid robot include actuators, sensors, control systems, and power sources..."
+        citations:
+          type: array
+          items:
+            $ref: '#/components/schemas/Citation'
+          description: Source citations for the answer
+        queryId:
+          type: string
+          description: Unique identifier for this query
+          example: "query-67890"
+
+    Citation:
+      type: object
+      required:
+        - chapterId
+        - chapterTitle
+        - content
+      properties:
+        chapterId:
+          type: string
+          description: The chapter where the citation is from
+          example: "chapter-humanoid-basics"
+        chapterTitle:
+          type: string
+          description: Title of the cited chapter
+          example: "Basics of Humanoid Robotics"
+        content:
+          type: string
+          description: The specific content that was cited
+          example: "Humanoid robots typically include multiple actuators for movement..."
+
+    TranslateRequest:
+      type: object
+      required:
+        - content
+        - targetLanguage
+      properties:
+        content:
+          type: string
+          description: The content to translate
+          example: "This is a chapter about humanoid robotics."
+        targetLanguage:
+          type: string
+          description: Target language code (default is 'ur' for Urdu)
+          example: "ur"
+        sourceLanguage:
+          type: string
+          description: Source language code (default is 'en' for English)
+          example: "en"
+
+    TranslateResponse:
+      type: object
+      required:
+        - translatedContent
+        - sourceLanguage
+        - targetLanguage
+      properties:
+        translatedContent:
+          type: string
+          description: The translated content
+          example: "یہ ہیومنوڈ روبوٹکس کے بارے میں ایک باب ہے۔"
+        sourceLanguage:
+          type: string
+          description: The original language code
+          example: "en"
+        targetLanguage:
+          type: string
+          description: The target language code
+          example: "ur"
+        cacheUsed:
+          type: boolean
+          description: Whether the translation was retrieved from cache
+          example: false
+
+    ErrorResponse:
+      type: object
+      required:
+        - error
+        - message
+      properties:
+        error:
+          type: string
+          description: Error code
+          example: "QUERY_ERROR"
+        message:
+          type: string
+          description: Human-readable error message
+          example: "The query could not be processed"

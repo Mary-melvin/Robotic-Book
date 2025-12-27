@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- JavaScript/TypeScript (Node.js LTS), Python 3.11 (for backend services) + Docusaurus 3.x, FastAPI, Qdrant, Neon, better-auth (001-book-generation)
+- Docusaurus static files, Qdrant vector store, Neon database (001-book-generation)
+
+## Recent Changes
+- 001-book-generation: Added JavaScript/TypeScript (Node.js LTS), Python 3.11 (for backend services) + Docusaurus 3.x, FastAPI, Qdrant, Neon, better-auth

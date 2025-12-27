@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Robot head with AI brain pattern -->
+  <defs>
+    <linearGradient id="robotGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <pattern id="brainPattern" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0,0 C2,2 8,2 10,0 M0,5 C2,7 8,7 10,5 M0,10 C2,12 8,12 10,10" fill="none" stroke="white" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <!-- Robot head -->
+  <rect x="50" y="40" width="100" height="100" rx="20" fill="url(#robotGradient)" stroke="white" stroke-width="3"/>
+
+  <!-- AI Brain pattern overlay -->
+  <rect x="50" y="40" width="100" height="100" rx="20" fill="url(#brainPattern)"/>
+
+  <!-- Eyes -->
+  <circle cx="80" cy="75" r="10" fill="white"/>
+  <circle cx="120" cy="75" r="10" fill="white"/>
+  <circle cx="80" cy="75" r="5" fill="#4f46e5"/>
+  <circle cx="120" cy="75" r="5" fill="#4f46e5"/>
+
+  <!-- Mouth/speaking element -->
+  <rect x="90" y="105" width="20" height="5" rx="2" fill="white"/>
+
+  <!-- Book spine -->
+  <rect x="45" y="40" width="5" height="100" fill="#4f46e5"/>
+
+  <!-- Book pages -->
+  <path d="M45,40 L40,40 L40,140 L45,140" fill="#818cf8" stroke="white" stroke-width="1"/>
+
+  <!-- Title text representation -->
+  <text x="100" y="165" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">AI ROBOTICS</text>
+
+  <!-- Circuit pattern details -->
+  <path d="M60,50 Q70,45 80,50" fill="none" stroke="white" stroke-width="1" opacity="0.5"/>
+  <path d="M120,50 Q130,45 140,50" fill="none" stroke="white" stroke-width="1" opacity="0.5"/>
+  <circle cx="70" cy="90" r="3" fill="white" opacity="0.7"/>
+  <circle cx="130" cy="90" r="3" fill="white" opacity="0.7"/>
+</svg>

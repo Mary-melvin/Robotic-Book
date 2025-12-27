@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Autonomous Decision Making -->
+  <defs>
+    <linearGradient id="decisionGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Brain with decision elements -->
+  <circle cx="100" cy="100" r="50" fill="url(#decisionGradient)" stroke="white" stroke-width="3"/>
+
+  <!-- Brain pattern -->
+  <path d="M70,80 Q80,75 90,80 Q100,75 110,80 Q120,75 130,80" fill="none" stroke="white" stroke-width="2" opacity="0.7"/>
+  <path d="M70,100 Q80,95 90,100 Q100,95 110,100 Q120,95 130,100" fill="none" stroke="white" stroke-width="2" opacity="0.7"/>
+  <path d="M70,120 Q80,115 90,120 Q100,115 110,120 Q120,115 130,120" fill="none" stroke="white" stroke-width="2" opacity="0.7"/>
+
+  <!-- Decision elements -->
+  <circle cx="80" cy="80" r="6" fill="white" stroke="url(#decisionGradient)" stroke-width="2"/>
+  <circle cx="120" cy="80" r="6" fill="white" stroke="url(#decisionGradient)" stroke-width="2"/>
+  <circle cx="100" cy="120" r="6" fill="white" stroke="url(#decisionGradient)" stroke-width="2"/>
+
+  <!-- Decision tree -->
+  <line x1="100" y1="60" x2="80" y2="80" stroke="white" stroke-width="2" opacity="0.8"/>
+  <line x1="100" y1="60" x2="120" y2="80" stroke="white" stroke-width="2" opacity="0.8"/>
+  <line x1="100" y1="60" x2="100" y2="120" stroke="white" stroke-width="2" opacity="0.8"/>
+
+  <!-- Logic symbols -->
+  <text x="80" y="85" font-family="Arial" font-size="12" fill="url(#decisionGradient)" text-anchor="middle">A</text>
+  <text x="120" y="85" font-family="Arial" font-size="12" fill="url(#decisionGradient)" text-anchor="middle">B</text>
+  <text x="100" y="125" font-family="Arial" font-size="12" fill="url(#decisionGradient)" text-anchor="middle">C</text>
+</svg>

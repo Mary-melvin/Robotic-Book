@@ -1,0 +1,61 @@
+
+
+.chapterGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.chapterCard {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: box-shadow var(--ifm-transition-fast) ease,
+    border-color var(--ifm-transition-fast) ease;
+}
+
+.chapterCard:hover {
+  box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.1);
+  border-color: var(--ifm-color-primary);
+}
+
+.chapterCard h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.chapterCard h3 a {
+  text-decoration: none;
+  color: var(--ifm-heading-color);
+}
+
+.chapterCard h3 a:hover {
+  color: var(--ifm-color-primary);
+}
+
+.description {
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 1rem;
+}
+
+.readButton {
+  display: inline-block;
+  background-color: var(--ifm-color-primary);
+  color: white !important;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background-color var(--ifm-transition-fast) ease;
+}
+
+.readButton:hover {
+  background-color: var(--ifm-color-primary-dark);
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .chapterGrid {
+    grid-template-columns: 1fr;
+  }
+}
